@@ -108,8 +108,6 @@ sudo systemctl reboot
 install-software.sh --skywave
 ```
 ```bash
-sudo bootc switch --transport registry ghcr.io/ab9il/skywavelinux:latest
-sudo systemctl reboot
 ```
 4. Allow time for your Homebrew and Flatpak apps to download and install.
 
