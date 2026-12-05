@@ -107,8 +107,6 @@ sudo systemctl reboot
 ```bash
 install-software.sh --skywave
 ```
-```bash
-```
 4. Allow time for your Homebrew and Flatpak apps to download and install.
 
 As your normal user, you can execute these as needed, in the terminal:
