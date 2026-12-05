@@ -105,7 +105,7 @@ sudo systemctl reboot
 ```
 3. Run the software installer which will pull in items from FlatHub, HomeBrew, and also set up a Python virtual environment:
 ```bash
-software-instaler.sh --catbird
+install-software.sh --skywave
 ```
 ```bash
 sudo bootc switch --transport registry ghcr.io/ab9il/skywavelinux:latest
