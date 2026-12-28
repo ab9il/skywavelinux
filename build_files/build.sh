@@ -21,6 +21,7 @@ log "Enable Copr repos..."
 COPR_REPOS=(
     agriffis/neovim-nightly # neovim nightly builds
     che/nerd-fonts          # nerd fonts and symbols
+    claaj/typst             # typst pdf engine for pandoc
     errornointernet/packages
     heus-sueh/packages # for matugen/swww
     leloubil/wl-clip-persist
@@ -44,6 +45,7 @@ COPR_PKGS=(
     python3-neovim
     nerd-fonts
     ripgrep-all
+    typst
     wl-clip-persist
 )
 
@@ -101,10 +103,6 @@ ADDITIONAL_SYSTEM_APPS=(
     poppler-utils
     ripgrep
     sshuttle
-    texlive-collection-fontsrecommended
-    texlive-collection-xetex
-    texlive-mdwtools
-    texlive-latex
     tor
     wl-clipboard
     # --- software-defined-radio ---
