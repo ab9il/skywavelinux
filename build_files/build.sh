@@ -95,11 +95,16 @@ ADDITIONAL_SYSTEM_APPS=(
     distrobox
     fuzzel
     glow
+    pandoc
     parallel
     poppler
     poppler-utils
     ripgrep
     sshuttle
+    texlive-collection-fontsrecommended
+    texlive-collection-xetex
+    texlive-mdwtools
+    texlive-latex
     tor
     wl-clipboard
     # --- software-defined-radio ---
@@ -111,9 +116,6 @@ ADDITIONAL_SYSTEM_APPS=(
     SoapySDR-devel
     soapy-rtlsdr
     soapy-uhd
-    texlive-collection-fontsrecommended
-    texlive-collection-xetex
-    texlive-latex
     uhd
     uhd-devel
 )
